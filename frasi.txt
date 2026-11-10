@@ -1,0 +1,646 @@
+Ariete | Ariete, non vale la pena ostinarsi su quella storia. Passa oltre.
+Toro | Toro, le tue motivazioni e le scuse che trovi sono due cose ben diverse.
+Gemelli | Gemelli, le persone non capiscono le tue allusioni. Sii più diretto.
+Cancro | Cancro, hai commesso un errore importante. Rimedia.
+Leone | Leone, scrivi una lettera d'amore a quella persona. La sta aspettando.
+Vergine | Vergine, chiedi una mano a Toro. Ti aiuterà molto.
+Bilancia | Bilancia, non dovresti mai supplicare qualcuno di amarti. Volta pagina.
+Scorpione | Scorpione, ritagliati un po' di spazio per te. 
+Sagittario | Sagittario, impara a comunicare meglio quello che pensi. 
+Capricorno | Gemelli, Capricorno non è un buon amico per te.
+Aquario | Aquario, dovrebbero vergognarsi di quello che ti hanno fatto.
+Pesci | Pesci, fatti i fatti tuoi.
+Ariete | Ariete, invita quella persona a uscire.
+Toro | Toro, abbi più fiducia in te. Basta piangersi addosso.
+Gemelli | Gemelli, puoi ancora rimediare: chiedi scusa.
+Cancro | Cancro, sai davvero di cosa hai bisogno?
+Leone | Leone, non può funzionare con Cancro.
+Vergine | Vergine, quella persona ha bisogno di capire che ci tieni.
+Bilancia | Bilancia, mangiarti le unghie non risolverà i tuoi problemi.
+Scorpione | Scorpione, tienitelo/a nei pantaloni. 
+Sagittario | Sagittario, scambi spesso l'impulsività con il coraggio.
+Capricorno | Capricorno, trova la forza di andare avanti.
+Aquario | Aquario, manchi a un vecchio amico.
+Pesci | Pesci, bacia Sagittario e non lasciarlo andare.
+Ariete | Ariete, niente può fermarti.
+Toro | Toro, qualcuno ti parla alle spalle.
+Gemelli | Gemelli, vedrai che andrà tutto benissimo.
+Cancro | Cancro, apri il cuore a chi tiene davvero a te.
+Leone | Leone, sei una persona davvero preziosa.
+Vergine | Vergine, sei nei suoi pensieri, ma non può fare quella cosa. Dagli tempo.
+Bilancia | Bilancia, non nasconderti.
+Scorpione | Toro e Scorpione, chiaritevi.
+Sagittario | Sagittario, non sei al mondo per compiacere gli altri. 
+Capricorno | Capricorno, forse è arrivato il momento di andare in terapia.
+Aquario | Aquario, sei troppo rigido. Ammorbidisciti.
+Pesci | Toro, Pesci ti sta nascondendo un segreto.
+Ariete | Leone, non è colpa tua: le cose ti sono sfuggite di mano.
+Toro | Toro, non ragioni abbastanza sulle cose.
+Gemelli | Capricorno, continui a difendere Gemelli, ma lui continua a metterti in cattiva luce. Apri gli occhi.
+Cancro | Cancro, lasciati andare e lascia che le cose facciano il loro corso.
+Leone | Leone, Aquario non meritava il tuo amore. Hai fatto bene a lasciarlo andare.
+Vergine | Leone, Vergine è stufo marcio delle bugie che hai raccontato.
+Bilancia | Sagittario, chiama Bilancia: manchi anche a lei.
+Scorpione | Scorpione, Vergine ha perso la testa per te.
+Sagittario | Sagittario, la tua vita è un disastro.
+Capricorno | Cancro, Capricorno sa solo una cosa: non vuole restare qui senza il tuo amore.
+Aquario | Leone si perde ogni volta nei tuoi occhi, Gemelli.
+Pesci | Pesci, la risposta è no.
+Ariete | Ariete, sei davvero divertente.
+Toro | Toro, il problema sei tu.
+Gemelli | Gemelli, le tue opinioni contano.
+Cancro | Cancro, hai preso un abbaglio.
+Leone | Leone, chi si fa gli affari propri campa cent'anni.
+Vergine | Vergine, hanno perso la testa per te.
+Bilancia | Bilancia, le tue battute non fanno ridere: sono offensive.
+Scorpione | Scorpione, qualcuno ti ama di nascosto.
+Sagittario | Sagittario, fatti sentire e diglielo chiaramente.
+Capricorno | Capricorno, si pentiranno di quello che hanno fatto.
+Aquario | Aquario, quel messaggio... invialo.
+Pesci | Pesci, hai un fascino particolare.
+Ariete | Ariete, qualcuno ti ha tradito.
+Toro | Toro, impara a pensare con la tua testa.
+Gemelli | Gemelli, prenditi cura di te.
+Cancro | Cancro, sai cosa devi fare.
+Leone | Leone, mettiti alla prova.
+Vergine | Vergine, prova a praticare un nuovo sport.
+Bilancia | Bilancia, vogliono che sia tu a scrivere loro.
+Scorpione | Scorpione, accetta ciò che non puoi cambiare.
+Sagittario | Sagittario, sei migliore di loro.
+Capricorno | Capricorno, una sorpresa è in arrivo.
+Aquario | Aquario, la tua energia è incredibile.
+Pesci | Pesci, le tue parole hanno un peso.
+Ariete | Ariete, pensa bene a quella cosa.
+Toro | Toro, ma lo fai apposta a essere così vago?
+Gemelli | Gemelli, hai bisogno di una pausa.
+Cancro | Cancro, prova a formulare un pensiero originale, per una volta.
+Leone | Leone, le cose stanno andando nella direzione giusta.
+Vergine | Vergine, cosa immagini che ti direbbe Bilancia se facessi tu il primo passo?
+Bilancia | Bilancia, la vanità ti sta prendendo la mano.
+Scorpione | Scorpione, qualcuno vuole attirare la tua attenzione.
+Sagittario | Sagittario, oggi sbarazzati di dieci oggetti inutili.
+Capricorno | Capricorno, fai un respiro profondo e ricomincia.
+Ariete | Ariete, non rispondere a caldo.
+Toro | Toro, stai forzando le cose.
+Gemelli | Gemelli, scegli una sola priorità.
+Cancro | Cancro, se Vergine avesse una macchina del tempo, tu saresti proprio lì accanto.
+Leone | Leone, stai rendendo felicissimo un altro Leone.
+Vergine | Vergine, la risposta è sì.
+Bilancia | Bilancia, sai sempre come risollevare il morale degli altri.
+Scorpione | Scorpione, quanta strada hai fatto.
+Sagittario | Sagittario, prenota un viaggio, anche piccolo.
+Capricorno | Capricorno, la tua capacità di cogliere schemi e collegamenti non ha eguali.
+Aquario | Aquario, scrivi un'idea folle e tienila.
+Pesci | Pesci, i tuoi sogni meritano un piano.
+Ariete | Ariete, sei speciale.
+Toro | Toro, ti stai trattenendo, lo sanno tutti.
+Gemelli | Gemelli, con Vergine puoi abbassare la guardia.
+Cancro | Cancro, volta pagina.
+Leone | Leone, sei uno su un milione.
+Vergine | Vergine, fidati del tuo partner.
+Bilancia | Bilancia, non devi per forza essere sempre quello forte.
+Scorpione | Scorpione, sei come una meteora.
+Sagittario | Sagittario, stai fermo un attimo e respira.
+Capricorno | Capricorno, stai andando alla grande.
+Aquario | Aquario, non pretendere che tutti ti seguano.
+Pesci | Pesci, il tuo cuore è grande, ma non è un rifugio per tutti.
+Ariete | Ariete, non sei innocente come sembri.
+Toro | Toro, respira prima di rispondere.
+Gemelli | Gemelli, finisci una cosa prima di iniziarne un'altra.
+Cancro | Cancro, riordina i ricordi, ma non restarci dentro.
+Leone | Leone, goditi il momento.
+Vergine | Vergine, oggi concediti un errore.
+Bilancia | Bilancia, scegli te, per una volta.
+Scorpione | Scorpione, andrà tutto bene.
+Sagittario | Sagittario, Capricorno ti sta pensando.
+Capricorno | Capricorno, Bilancia è fiera di te.
+Aquario | Aquario e Pesci, organizzate un viaggio.
+Pesci | Pesci, oggi la tua intuizione ha ragione.
+Ariete | Ariete, oggi fai il primo passo.
+Toro | Toro, con Leone puoi abbassare la guardia.
+Gemelli | Gemelli, con lui eri una presenza fantastica.
+Cancro | Cancro, ti meriti un giorno di riposo.
+Leone | Leone, fai un complimento sincero a qualcuno.
+Vergine | Vergine, sei più utile di quanto pensi.
+Bilancia | Bilancia, non ti serve il permesso di nessuno.
+Scorpione | Scorpione, un abbraccio vale più di una spiegazione.
+Sagittario | Sagittario, non ti stai circondando delle persone giuste.
+Capricorno | Capricorno, prenditi il merito di ciò che hai fatto.
+Aquario | Aquario, l'indipendenza non esclude l'affetto.
+Pesci | Pesci, ascolta il tuo istinto.
+Ariete | Ariete, Toro farebbe qualsiasi cosa per te.
+Toro | Toro, la testardaggine non è sempre una virtù.
+Gemelli | Gemelli, parla meno, ascolta di più.
+Cancro | Cancro, scrivi tu per primo.
+Leone | Leone, ti guardano, ma non per giudicarti.
+Vergine | Vergine, Sagittario ti ha perdonato.
+Bilancia | Bilancia, il tuo parere conta più di quanto pensi.
+Scorpione | Scorpione, lascia andare quel rancore.
+Sagittario | Sagittario, Ariete ti copre le spalle.
+Capricorno | Capricorno, la pazienza che hai avuto verrà ripagata.
+Aquario | Aquario, sei amato.
+Pesci | Pesci, un altro Pesci vuole passare con te il resto della vita.
+Ariete | Ariete, smetti di giustificarti.
+Toro | Toro, hai scelto la carriera giusta.
+Gemelli | Tra Gemelli e Cancro non è finita qui.
+Cancro | Cancro, non è tutta colpa tua.
+Leone | Leone, qualcuno ti ammira in silenzio.
+Vergine | Vergine, tra te e Capricorno c'è più di quanto sembri.
+Bilancia | Bilancia, Aquario ti copre le spalle.
+Scorpione | Scorpione, hai una luce che non mostri a nessuno.
+Sagittario | Sagittario, ti stai basando su supposizioni, non su fatti.
+Capricorno | Capricorno, stai costruendo qualcosa di grande, ma con calma.
+Aquario | Aquario, ascolta chi la pensa diversamente.
+Pesci | Pesci, di' no senza spiegare troppo.
+Ariete | Ariete, hai preso la decisione giusta.
+Toro | Toro, il posto di lavoro non è il luogo giusto per sfogarsi.
+Gemelli | Gemelli, sii coerente con quello che dici.
+Cancro | Cancro, non tenerti dentro quello che senti.
+Leone | Leone, Scorpione ti ama.
+Vergine | Vergine, non rimandare quella conversazione.
+Bilancia | Bilancia, Scorpione ti sta pensando.
+Scorpione | Scorpione, hai più magnetismo di quanto credi.
+Sagittario | Sagittario, il mondo è più bello con te dentro.
+Capricorno | Capricorno, ami Sagittario più di quanto pensi.
+Aquario | Aquario, ci tengono a te più di quanto pensi.
+Pesci | Pesci, la tua energia è così calda.
+Ariete | Ariete, questo è il tuo momento.
+Toro | Toro, trattati bene.
+Gemelli | Gemelli, la tua voce rende più bella la giornata di qualcuno.
+Cancro | Cancro, sei più forte di come ti vedi.
+Leone | Leone, per Cancro eri una persona preziosa.
+Vergine | Vergine, Aquario ti aspetta dove vi siete salutati.
+Bilancia | Bilancia, smettila di litigare con Capricorno.
+Scorpione | Scorpione, oggi parla apertamente.
+Sagittario | Sagittario, finisci quello che hai iniziato.
+Capricorno | Capricorno, impara a delegare.
+Aquario | Aquario, hai fatto un ottimo lavoro.
+Pesci | Pesci, goditi la quiete.
+Ariete | Ariete, non tutte le battaglie vanno combattute.
+Toro | Toro, ascolta un parere diverso dal tuo.
+Gemelli | Gemelli, qualcuno ti pensa prima di addormentarsi.
+Cancro | Cancro, Bilancia ti ha perdonato.
+Leone | Leone, Scorpione ti ha perdonato.
+Vergine | Vergine, meriti cose meravigliose.
+Bilancia | Bilancia, sei come un fiore.
+Scorpione | Scorpione, Sagittario ti sta pensando.
+Sagittario | Sagittario, una nuova avventura sta arrivando.
+Capricorno | Capricorno, nel cuore di Ariete hai sempre avuto il primo posto.
+Aquario | Aquario, non essere pigro.
+Pesci | Pesci, non assorbire gli umori degli altri.
+Ariete | Ariete, hai più pazienza di quanta ne credi.
+Toro | Toro, la tua dolcezza non passa inosservata.
+Gemelli | Gemelli, non ripetere la stessa battuta.
+Cancro | Cancro, metti dei limiti, anche con chi ami.
+Leone | Leone, Bilancia ha bisogno di te più di quanto ammetta.
+Vergine | Vergine, non criticare, suggerisci.
+Bilancia | Bilancia, di' le cose come stanno.
+Scorpione | Scorpione, Pesci ti copre le spalle.
+Sagittario | Sagittario, Cancro sogna un viaggio con te.
+Capricorno | Capricorno, non c'è nessuno al tuo livello.
+Aquario | Aquario e Gemelli, presto vi chiarirete.
+Pesci | Pesci, hai un bel talento per la scrittura.
+Ariete | Ariete, non hai niente da dimostrare.
+Toro | Toro, meriti una giornata lenta e piena di cose buone.
+Gemelli | Gemelli, sei una compagnia preziosa.
+Cancro | Cancro, non preoccuparti. Andrà tutto bene per te.
+Leone | Leone, rilassati, non devi dimostrare niente.
+Vergine | Vergine, insegui i tuoi sogni.
+Bilancia | Bilancia, sei una meraviglia.
+Scorpione | Scorpione, menti molto bene.
+Sagittario | Sagittario, non scappare dalle responsabilità.
+Capricorno | Capricorno, mantieni la calma.
+Aquario | Aquario, non giudicare chi non ti capisce.
+Pesci | Pesci e Cancro, presto vi chiarirete.
+Ariete | Ariete, chiama chi non senti da un po'.
+Toro | Toro, non rimandare quella telefonata.
+Gemelli | Gemelli, non promettere quello che non puoi mantenere.
+Cancro | Cancro, Vergine ha bisogno di te più di quanto ammetta.
+Leone | Leone, tra te e Sagittario c'è più di quanto sembri.
+Vergine | Vergine, metti al primo posto la tua felicità, per favore.
+Bilancia | Bilancia, Sagittario tiene davvero a te.
+Scorpione | Scorpione, un altro Scorpione apprezza tutto quello che fai.
+Sagittario | Sagittario, la tua allegria è un regalo.
+Capricorno | Capricorno e Toro, presto vi chiarirete.
+Aquario | Aquario, prenditi cura di Cancro.
+Pesci | Pesci, a loro non piace il soprannome che usi per loro.
+Ariete | Ariete, con Cancro puoi abbassare la guardia.
+Toro | Toro, qualcuno vuole costruire qualcosa di bello con te.
+Gemelli | Gemelli, oggi un messaggio ti farà sorridere.
+Cancro | Cancro, hai uno spirito competitivo esagerato.
+Leone | Leone, ammetti un errore, ti farà bene.
+Vergine | Vergine, non preoccuparti di ciò che non puoi controllare.
+Bilancia | Bilancia, non evitare il conflitto, affrontalo con calma.
+Scorpione | Scorpione, dimostri molta maturità.
+Sagittario | Sagittario, c'è chi ti segue ovunque con il cuore.
+Capricorno | Capricorno, Aquario merita una seconda possibilità.
+Aquario | Aquario, Pesci merita una seconda possibilità.
+Pesci | Pesci, prenditi cura di Leone.
+Ariete | Ariete, Pesci merita una seconda possibilità.
+Toro | Toro, la tua costanza è una forma d'amore.
+Gemelli | Gemelli, Sagittario ride ancora ripensando a te.
+Cancro | Cancro, la tua sensibilità è una forza.
+Leone | Leone, Capricorno ti aspetta dove vi siete salutati.
+Vergine | Vergine, Scorpione ha bisogno di te più di quanto ammetta.
+Bilancia | Bilancia, il tuo atteggiamento allegro ha cambiato la vita di Vergine.
+Scorpione | Scorpione, smettila di litigare con Aquario.
+Sagittario | Sagittario, non promettere cose che non farai.
+Capricorno | Capricorno, non tutto va pianificato.
+Aquario | Aquario, mostra anche le tue emozioni.
+Pesci | Pesci, il tuo cuore è un mare di dolcezza.
+Ariete | Ariete, smettila di tenerti tutto dentro.
+Toro | Toro, non tenere il broncio troppo a lungo.
+Gemelli | Gemelli, rispondi a quel messaggio che hai letto ieri.
+Cancro | Cancro, c'è casa dove ci sei tu.
+Leone | Leone, il tuo calore illumina le stanze.
+Vergine | Vergine, la tua cura per gli altri non passa inosservata.
+Bilancia | Bilancia, la tua gentilezza è una carezza.
+Scorpione | Scorpione, la tua profondità è un dono raro.
+Sagittario | Sagittario, meriti un amore che ti dia ali.
+Capricorno | Capricorno, tutto il tuo impegno sta per essere ripagato.
+Aquario | Aquario, la tua originalità è un tesoro.
+Pesci | Pesci, ti stavi comportando in modo strano. Perché?
+Ariete | Ariete, le cose belle stanno per arrivare.
+Toro | Toro, Cancro pensa a te con tenerezza.
+Gemelli | Gemelli, la tua curiosità illumina chi ti sta intorno.
+Cancro | Cancro, cancella il suo numero.
+Leone | Leone, fatti sentire.
+Vergine | Vergine, i dettagli contano, ma non tutti.
+Bilancia | Bilancia, non rimandare quella risposta.
+Scorpione | Scorpione, chi ti ama sa che il tuo cuore è un tesoro.
+Sagittario | Sagittario, oggi qualcosa di bello ti aspetta dietro l'angolo.
+Capricorno | Capricorno, meriti dolcezza dopo tanta fatica.
+Aquario | Aquario, qualcuno ti ama proprio perché sei diverso dagli altri.
+Pesci | Pesci, qualcuno vuole vivere i tuoi sogni con te.
+Ariete | Ariete, qualcuno pensa a te con un sorriso.
+Toro | Toro, oggi la fortuna è dalla tua parte.
+Gemelli | Gemelli, hai un modo unico di far sentire le persone a casa.
+Cancro | Cancro, qualcuno sogna di prendersi cura di te.
+Leone | Leone, qualcuno ti guarda come si guarda il sole.
+Vergine | Vergine, meriti la stessa attenzione che dai.
+Bilancia | Bilancia, c'è armonia in arrivo.
+Scorpione | Scorpione, l'intensità stanca, concediti un po' di leggerezza.
+Sagittario | Sagittario, non rimandare quella conversazione importante.
+Capricorno | Capricorno, chiedi aiuto, non è debolezza.
+Aquario | Aquario, rispondi ai messaggi, anche con un semplice ciao.
+Pesci | Pesci, meriti un amore morbido e gentile.
+Ariete | Ariete, riposa, il mondo può aspettare.
+Toro | Toro, hai ancora tempo, non avere fretta.
+Gemelli | Gemelli, non farti trascinare nei pettegolezzi.
+Cancro | Cancro, meriti la stessa tenerezza che dai.
+Leone | Leone, meriti ammirazione e tenerezza insieme.
+Vergine | Vergine, oggi qualcuno ti dirà una cosa bellissima.
+Bilancia | Bilancia, qualcuno ti guarda con occhi innamorati.
+Scorpione | Scorpione, meriti fiducia, e ne riceverai.
+Sagittario | Sagittario, la tua sincerità è una dote rara.
+Capricorno | Capricorno, Ariete ti pensa con affetto.
+Aquario | Aquario, Gemelli ti sorride.
+Pesci | Pesci, Toro ti nasconde qualcosa.
+Ariete | Ariete, hai un cuore più grande di quanto lasci vedere.
+Toro | Toro, c'è chi ti sceglie ogni giorno.
+Gemelli | Gemelli, una buona notizia è in arrivo.
+Cancro | Cancro, non rivangare quella storia.
+Leone | Leone, oggi lascia parlare gli altri.
+Vergine | Vergine, non dare tutto per scontato.
+Bilancia | Bilancia, una pausa non è una resa.
+Scorpione | Scorpione, Vergine ti guarda con ammirazione.
+Sagittario | Sagittario, Bilancia ti pensa con un sorriso.
+Capricorno | Capricorno, la tua serietà nasconde un cuore tenero.
+Aquario | Aquario, oggi arriva un'idea luminosa.
+Pesci | Pesci, Aquario ti pensa con affetto.
+Ariete | Ariete, oggi qualcosa ti sorprenderà in modo piacevole.
+Toro | Toro, le tue radici ti rendono forte.
+Gemelli | Gemelli, qualcuno ti scriverebbe all'infinito.
+Cancro | Cancro, Leone ti guarda con occhi pieni di affetto.
+Leone | Leone, la tua generosità torna sempre indietro.
+Vergine | Vergine, non devi fare tutto perfettamente: sei già abbastanza.
+Bilancia | Bilancia, meriti un amore che non ti fa dubitare.
+Scorpione | Scorpione, la tua finta sicurezza passa per arroganza.
+Sagittario | Sagittario, ascolta chi ha più esperienza di te.
+Capricorno | Capricorno, non misurare il tuo valore sul lavoro.
+Aquario | Aquario, smetti di analizzare, vivi un po'.
+Pesci | Pesci, oggi la fortuna ti sorride.
+Ariete | Ariete, oggi scegli la strada più semplice.
+Toro | Toro, cambia una piccola abitudine oggi.
+Gemelli | Gemelli, una domanda sincera vale più di mille battute.
+Cancro | Cancro, la guarigione è già iniziata.
+Leone | Leone, Aquario ti pensa con affetto.
+Vergine | Vergine, Toro ti stima moltissimo.
+Bilancia | Bilancia, Sagittario sente la tua mancanza.
+Scorpione | Scorpione, oggi qualcosa si scioglie dentro di te.
+Sagittario | Sagittario, hai un ottimismo che guarisce.
+Capricorno | Capricorno, oggi lasciati coccolare.
+Aquario | Aquario, meriti un amore libero e sincero.
+Pesci | Pesci, Gemelli non dimentica quello che è successo.
+Ariete | Ariete, meriti amore, così come sei.
+Toro | Toro, qualcosa di bello sta crescendo, piano piano.
+Gemelli | Gemelli, meriti conversazioni che ti fanno sentire visto.
+Cancro | Cancro, chiama la persona che ti vuole bene.
+Leone | Leone, porta rispetto.
+Vergine | Vergine, ringrazia chi ti aiuta senza farsi vedere.
+Bilancia | Bilancia, non scusarti per ogni cosa.
+Scorpione | Scorpione, sei una forza gentile.
+Sagittario | Sagittario, tutto quello che cerchi è più vicino di quanto sembri.
+Capricorno | Capricorno, qualcuno è orgoglioso di te.
+Aquario | Aquario, il tuo cuore è più caldo di quanto sembri.
+Pesci | Pesci, la tua immaginazione crea cose bellissime.
+Ariete | Ariete, la tua energia fa bene a chi ti sta vicino.
+Toro | Toro, sei un porto sicuro per chi ti conosce.
+Gemelli | Gemelli, Aquario ti ha nel cuore.
+Cancro | Cancro, oggi il cuore sarà più leggero.
+Leone | Leone, oggi qualcuno ti dirà grazie.
+Vergine | Vergine, c'è una pace in arrivo per te.
+Bilancia | Bilancia, oggi una dolce sorpresa ti sorriderà.
+Scorpione | Scorpione, non mettere alla prova chi ti vuole bene.
+Sagittario | Sagittario, l'onestà non significa essere bruschi.
+Capricorno | Capricorno, smetti di rimandare il riposo.
+Aquario | Aquario, non sparire, anche se la solitudine ti attira.
+Pesci | Pesci, c'è chi ti ama per come sei.
+Ariete | Ariete, prenditi il tempo di capire cosa vuoi davvero.
+Toro | Toro, oggi di' di sì a un invito.
+Gemelli | Gemelli, oggi di' la verità, anche se è scomoda.
+Cancro | Cancro, chi ti ama non se ne va.
+Leone | Leone, hai un cuore d'oro, e si vede.
+Vergine | Vergine, le tue piccole attenzioni cambiano le giornate degli altri.
+Bilancia | Bilancia, la tua eleganza è nelle piccole cose.
+Scorpione | Scorpione, una bella sorpresa è in arrivo.
+Sagittario | Sagittario, qualcuno ha voglia di ridere con te fino a tardi.
+Capricorno | Capricorno, stai costruendo qualcosa di bellissimo.
+Aquario | Aquario, una bella sorpresa sta per raggiungerti.
+Pesci | Pesci, non è il tuo momento.
+Ariete | Ariete, ogni passo che fai ti avvicina a ciò che desideri.
+Toro | Toro, Pesci ti regalerebbe la luna, se potesse.
+Gemelli | Gemelli, ogni tua parola gentile resta a lungo.
+Cancro | Cancro, fidati di più del tuo istinto.
+Leone | Leone, non cercare sempre applausi.
+Vergine | Vergine, ti stanno chiedendo di rallentare.
+Bilancia | Bilancia, decidi in fretta, la scelta perfetta non esiste.
+Scorpione | Scorpione, c'è chi vuole conoscere ogni parte di te.
+Sagittario | Sagittario, la libertà e l'amore possono stare insieme.
+Capricorno | Capricorno, c'è chi vuole festeggiare con te.
+Aquario | Aquario, Pesci ti pensa con dolcezza.
+Pesci | Pesci, Toro sogna di restare con te.
+Ariete | Ariete, hai più coraggio di quanto credi.
+Toro | Toro, il tuo affetto vale più di mille parole.
+Gemelli | Gemelli, c'è una persona che aspetta solo un tuo cenno.
+Cancro | Cancro, sei il pensiero gentile di qualcuno.
+Leone | Leone, la tua risata fa bene a tutti.
+Vergine | Vergine, qualcuno ti vuole bene in modo semplice e vero.
+Bilancia | Bilancia, hai un cuore che sa vedere il bello.
+Scorpione | Scorpione, il controllo non è sicurezza.
+Sagittario | Sagittario, oggi impara qualcosa da un errore.
+Capricorno | Capricorno, non giocare con i loro sentimenti.
+Aquario | Aquario, non rimandare quell'invito.
+Pesci | Pesci, una bella sorpresa nuota verso di te.
+Ariete | Ariete, stai rendendo tutto più difficile del necessario.
+Toro | Toro, non devi spiegare ogni tua scelta.
+Gemelli | Gemelli, abbassa il volume, anche quello dei pensieri.
+Cancro | Cancro, il tempo sta aggiustando ciò che ti ha ferito.
+Leone | Leone, c'è chi ti sceglie senza condizioni.
+Vergine | Vergine, hai un modo delicato di far stare bene le persone.
+Bilancia | Bilancia, Gemelli ti vuole accanto.
+Scorpione | Scorpione, Toro pensa a te con tanto affetto.
+Sagittario | Sagittario, Pesci vorrebbe partire con te.
+Capricorno | Capricorno, Pesci ti guarda con tenerezza.
+Aquario | Aquario, c'è chi ti capisce davvero.
+Pesci | Pesci, non devi giustificare le tue emozioni.
+Ariete | Ariete, qualcuno si illumina quando ti vede.
+Toro | Toro, una sorpresa dolce sta per arrivare.
+Gemelli | Gemelli, la tua leggerezza è un dono.
+Cancro | Cancro, lascia andare ciò che non puoi cambiare.
+Leone | Leone, non tutto ruota attorno a te, e va bene così.
+Vergine | Vergine, un po' di disordine non ha mai ucciso nessuno.
+Bilancia | Bilancia, non cercare approvazione.
+Scorpione | Scorpione, la tua lealtà è preziosa.
+Sagittario | Sagittario, hai già fatto il passo più difficile.
+Capricorno | Capricorno, il tuo valore non dipende dai risultati.
+Aquario | Aquario, il futuro ti somiglia, ed è bello.
+Pesci | Pesci, la tua empatia è un dono.
+Ariete | Ariete, il tuo entusiasmo è contagioso, nel modo migliore.
+Toro | Toro, hai tutto il tempo per essere felice.
+Gemelli | Gemelli, il futuro ha in serbo cose belle per te.
+Cancro | Cancro, una bella sorpresa ti aspetta a casa.
+Leone | Leone, il tuo coraggio ispira più persone di quante credi.
+Vergine | Vergine, oggi regalati un po' di leggerezza.
+Bilancia | Bilancia, non c'è bisogno di scegliere: puoi essere tutto.
+Scorpione | Scorpione, non cercare vendetta, cerca pace.
+Sagittario | Sagittario, cerca la verità, ma con delicatezza.
+Capricorno | Capricorno, non credono che tu ti stia impegnando abbastanza per vederli.
+Aquario | Aquario, fai un piccolo gesto utile per qualcuno.
+Pesci | Pesci, tutto si sistemerà con delicatezza.
+Ariete | Ariete, potresti essere un amico migliore per loro.
+Toro | Toro, dai tempo alle cose, non forzarle.
+Gemelli | Gemelli, ascolta cosa c'è sotto le parole.
+Cancro | Cancro, hai un cuore che sa accogliere.
+Leone | Leone, una dolce sorpresa è in arrivo.
+Vergine | Vergine, Gemelli ti pensa con tenerezza.
+Bilancia | Bilancia, la persona giusta ti sceglierà senza esitare.
+Scorpione | Scorpione, hai già dimostrato di farcela.
+Sagittario | Sagittario, presto ti arriverà una bella notizia.
+Capricorno | Capricorno, presto arriverà una bella pausa.
+Aquario | Aquario, qualcuno aspetta con gioia un tuo messaggio.
+Pesci | Pesci, metti ordine nei tuoi pensieri.
+Ariete | Ariete, Toro sogna di passare più tempo con te.
+Toro | Toro, qualcuno è grato di averti incontrato.
+Gemelli | Gemelli, Bilancia si sente al sicuro con te.
+Cancro | Cancro, permetti a te di sentire, senza giudicarti.
+Leone | Leone, scegli la gentilezza invece del sarcasmo.
+Vergine | Vergine, ti stai mentendo.
+Bilancia | Bilancia, smetti di dire di sì a tutti.
+Scorpione | Scorpione, qualcuno ti aspetta con il cuore aperto.
+Sagittario | Sagittario, sei una boccata d'aria per chi ti sta vicino.
+Capricorno | Capricorno, la tua costanza è affascinante.
+Aquario | Aquario, la tua gentilezza silenziosa vale tanto.
+Pesci | Pesci, qualcuno ti aspetta sull'altra riva del cuore.
+Ariete | Ariete, Leone ti ammira più di quanto dica.
+Toro | Toro, stai meglio di quanto credi.
+Gemelli | Gemelli, oggi raccontati una storia a lieto fine.
+Cancro | Cancro, Pesci ti pensa con un sorriso.
+Leone | Leone, Cancro ti porta nel cuore.
+Vergine | Vergine, tutto quello che hai seminato sta per fiorire.
+Bilancia | Bilancia, la tua presenza porta pace.
+Scorpione | Scorpione, di' quello che senti prima che sia tardi.
+Sagittario | Sagittario, non scappare quando le cose diventano vere.
+Capricorno | Capricorno, Ariete non dimentica quello che è successo.
+Aquario | Aquario, ricordati di chi ti vuole bene.
+Pesci | Pesci, sei una carezza per chi ti sta vicino.
+Ariete | Ariete, non decidere quando sei di fretta.
+Toro | Toro, la fiducia si costruisce a piccoli passi.
+Gemelli | Gemelli, la gelosia verso Scorpione non ti porta da nessuna parte.
+Cancro | Cancro, domani sarà più dolce di oggi.
+Leone | Leone, sei una persona rara.
+Vergine | Vergine, la tua calma è un rifugio.
+Bilancia | Bilancia, tutto si sta mettendo a posto.
+Scorpione | Scorpione, un abbraccio sincero sta per arrivare.
+Sagittario | Sagittario, oggi vola un po' più in alto.
+Capricorno | Capricorno, una sorpresa dolce ti aspetta stasera.
+Aquario | Aquario, Leone ti stima molto.
+Pesci | Pesci, non aspettare che siano gli altri a decidere.
+Ariete | Ariete, oggi è un buon giorno per sperare.
+Toro | Toro, il tuo abbraccio è casa per qualcuno.
+Gemelli | Gemelli, qualcuno ha conservato i tuoi messaggi.
+Cancro | Cancro, oggi scegli la calma.
+Leone | Leone, quella richiesta di aiuto merita una risposta.
+Vergine | Vergine, smetti di controllare tutto.
+Bilancia | Bilancia, ascolta ciò che vuoi tu prima di quello che vogliono gli altri.
+Scorpione | Scorpione, il tuo mistero affascina, ma il tuo calore conquista.
+Sagittario | Sagittario, una persona dolce sta per entrare nella tua vita.
+Capricorno | Capricorno, Cancro ti vuole bene.
+Aquario | Aquario, oggi sentiti parte di qualcosa di grande.
+Pesci | Pesci, Cancro ti porta con sé ovunque.
+Ariete | Ariete, stai per ricevere una bella notizia.
+Toro | Toro, Vergine ti pensa più spesso di quanto ammetta.
+Gemelli | Gemelli, hai più profondità di quanto lasci intendere.
+Cancro | Cancro, hai superato più di quanto immagini.
+Leone | Leone, l'amore ti sta cercando, lasciati trovare.
+Vergine | Vergine, una bella notizia arriva presto.
+Bilancia | Bilancia, Aquario ti vuole bene davvero.
+Scorpione | Scorpione, non sospettare sempre il peggio.
+Sagittario | Sagittario, pensa prima di fare quella battuta.
+Capricorno | Capricorno, Pesci ti nasconde qualcosa.
+Aquario | Aquario, chi ti vuole bene non ti chiede di cambiare.
+Pesci | Pesci, non rifugiarti nella fantasia.
+Ariete | Ariete, ascolta fino alla fine, per una volta.
+Toro | Toro, scrivi quello che provi, anche se non lo invii.
+Gemelli | Gemelli, prenditi il tempo di rispondere con calma.
+Cancro | Cancro, qualcuno vuole abbracciarti forte.
+Leone | Leone, Ariete non smette di sorridere per te.
+Vergine | Vergine, sei un punto fermo per chi ti ama.
+Bilancia | Bilancia, c'è una bella notizia sul tuo cammino.
+Scorpione | Scorpione, meriti pace e anche qualche coccola.
+Sagittario | Sagittario, Leone ti stima tantissimo.
+Capricorno | Capricorno, sei un pilastro per chi ti ama.
+Aquario | Aquario, dovresti sentirti in colpa.
+Pesci | Pesci, presto un sogno si avvererà.
+Ariete | Ariete, hai fatto più di quanto pensi, e si vede.
+Toro | Toro, le cose buone arrivano a chi sa aspettare, e tu hai aspettato bene.
+Gemelli | Gemelli, fai bene a chi ti ascolta.
+Cancro | Cancro, di' grazie a qualcuno.
+Leone | Leone, il coraggio sta anche nel chiedere scusa.
+Vergine | Vergine, lascia che le cose imperfette siano abbastanza.
+Bilancia | Bilancia, non prenderti sempre così sul serio.
+Scorpione | Scorpione, Aquario non ti dimentica.
+Sagittario | Sagittario, il tuo entusiasmo apre porte.
+Capricorno | Capricorno, sei più dolce di quanto lasci vedere.
+Aquario | Aquario, presto incontrerai qualcuno che parla la tua lingua.
+Pesci | Pesci, hai già tutto quello che serve per essere felice.
+Ariete | Ariete, la tua luce non è passata inosservata.
+Toro | Toro, oggi regalati un momento di dolcezza.
+Gemelli | Gemelli, a volte basta un sorriso, e il tuo è bellissimo.
+Cancro | Cancro, Scorpione ha un debole per te.
+Leone | Leone, hai il dono di far sentire speciali gli altri.
+Vergine | Vergine, meriti riposo e dolcezza.
+Bilancia | Bilancia, sei un dono per chi ti incontra.
+Scorpione | Scorpione, fidati almeno di una persona.
+Sagittario | Sagittario, fai attenzione a ciò che prometti.
+Capricorno | Capricorno, la disciplina serve, la rigidità no.
+Aquario | Aquario, Ariete ti nasconde qualcosa.
+Pesci | Pesci, la tua gentilezza non è invisibile.
+Ariete | Ariete, l'impulso passa, la conseguenza resta.
+Toro | Toro, non confrontarti con nessuno.
+Gemelli | Gemelli, non fidarti ciecamente di Leone.
+Cancro | Cancro, le persone giuste restano.
+Leone | Leone, qualcuno aspetta solo di dirti quanto vali.
+Vergine | Vergine, Leone ti vuole al suo fianco.
+Bilancia | Bilancia, qualcuno sogna di passare una serata con te.
+Scorpione | Scorpione, domani il peso sarà più lieve.
+Sagittario | Sagittario, meriti sorprese bellissime.
+Capricorno | Capricorno, sta per arrivare un momento di serenità.
+Aquario | Aquario, sei una luce per chi ti sta intorno.
+Pesci | Pesci, smetti di scusarti.
+Ariete | Ariete, una persona speciale ti sta pensando in questo momento.
+Toro | Toro, la tua pazienza sta per essere premiata.
+Gemelli | Gemelli, la persona giusta ama anche le tue mille idee.
+Cancro | Cancro, ricorda che puoi ricominciare quando vuoi.
+Leone | Leone, metti da parte l'orgoglio.
+Vergine | Vergine, fidati del processo.
+Bilancia | Bilancia, oggi circondati di cose che ami.
+Scorpione | Scorpione, c'è chi ti ama anche quando non ti mostri.
+Sagittario | Sagittario, tutto si aggiusta, anche ciò che sembra perso.
+Capricorno | Capricorno, meriti di sentirti al sicuro.
+Aquario | Aquario, Toro non dimentica quello che è successo.
+Pesci | Pesci, oggi lasciati portare dalla corrente giusta.
+Ariete | Ariete, tutto il tuo impegno sta per dare frutti.
+Toro | Toro, c'è più amore intorno a te di quanto immagini.
+Gemelli | Gemelli, Cancro ti vuole bene davvero.
+Cancro | Cancro, io sono dalla tua parte, sempre.
+Leone | Leone, oggi brilla senza chiedere scusa.
+Vergine | Vergine, sei più amabile di quanto pensi.
+Bilancia | Bilancia, scegli con calma, non con ansia.
+Scorpione | Scorpione, scrivi quello che non riesci a dire.
+Sagittario | Sagittario, rispondi a quei messaggi che stai trascurando.
+Capricorno | Capricorno, Gemelli ti sorride da lontano.
+Aquario | Aquario, stressi Pesci.
+Pesci | Pesci, Sagittario ti vuole bene.
+Ariete | Ariete, sei una presenza che scalda.
+Toro | Toro, tutto si sistemerà, e sarà bellissimo.
+Gemelli | Gemelli, oggi qualcuno ti dirà qualcosa di dolce.
+Cancro | Cancro, la tua dolcezza non è debolezza.
+Leone | Leone, ritaglia un'ora di silenzio.
+Vergine | Vergine, il tuo impegno sta venendo notato.
+Bilancia | Bilancia, meriti di stare al centro del tuo stesso cuore.
+Scorpione | Scorpione, tutto sta andando nella direzione giusta.
+Sagittario | Sagittario, chi ti ama aspetta con pazienza.
+Capricorno | Capricorno, il successo può aspettare un giorno.
+Aquario | Aquario, Capricorno sogna di averti accanto.
+Pesci | Pesci, smetti di pensare a ciò che non è successo.
+Ariete | Ariete, il tuo sorriso cambia la giornata di qualcuno.
+Toro | Toro, qualcuno ti ha scelto, senza dirtelo.
+Gemelli | Gemelli, sei una presenza che fa sentire a casa.
+Cancro | Cancro, cose belle stanno per tornare da te.
+Leone | Leone, la tua gentilezza è il tuo superpotere.
+Vergine | Vergine, chiedi una mano quando ti serve.
+Bilancia | Bilancia, stai al tuo ritmo.
+Scorpione | Scorpione, non tutto è un segreto da custodire.
+Sagittario | Sagittario, chi ti conosce sa quanto vali.
+Capricorno | Capricorno, tutto il bene che fai torna.
+Aquario | Aquario, tutto andrà al suo posto.
+Pesci | Pesci, c'è una canzone che parla di te e di qualcuno.
+Ariete | Ariete, Gemelli ha bisogno della tua risata.
+Toro | Toro, la tua lealtà è un regalo raro.
+Gemelli | Gemelli, la tua mente brillante ispira chi ti sta accanto.
+Cancro | Cancro, meriti un amore calmo e sincero.
+Leone | Leone, ascolta più di quanto vuoi essere ascoltato.
+Vergine | Vergine, oggi qualcuno ti cercherà con il cuore.
+Bilancia | Bilancia, il tuo sorriso fa luce.
+Scorpione | Scorpione, Cancro ti pensa spesso.
+Sagittario | Sagittario, la tua curiosità ti porterà lontano.
+Capricorno | Capricorno, concediti una pausa vera.
+Aquario | Aquario, hai più amici di quanti credi.
+Pesci | Pesci, di' grazie a chi ti è vicino.
+Ariete | Ariete, qualcuno ha voglia di abbracciarti.
+Toro | Toro, chi ti sta vicino si sente al sicuro.
+Gemelli | Gemelli, qualcuno desidera passare più tempo con te.
+Cancro | Cancro, Vergine non smette di pensarti.
+Leone | Leone, una bella storia sta per cominciare.
+Vergine | Vergine, fai un respiro profondo.
+Bilancia | Bilancia, resta presente.
+Scorpione | Scorpione, accetta ciò che non puoi cambiare.
+Sagittario | Sagittario, qualcuno apprezza la tua schiettezza più di quanto dica.
+Capricorno | Capricorno, qualcuno sogna una vita tranquilla con te.
+Aquario | Aquario, oggi un piccolo gesto ti riempirà il cuore.
+Pesci | Pesci, meriti una giornata piena di dolcezza.
+Ariete | Ariete, va bene così, stai facendo del tuo meglio.
+Toro | Toro, il tuo amore è fatto di gesti concreti, e si sentono.
+Gemelli | Gemelli, c'è chi apprezza ogni tua parola.
+Cancro | Cancro, ci sono persone che ti amano in silenzio.
+Leone | Leone, non cercare conferme fuori da te.
+Vergine | Vergine, ogni dettaglio che ami fa parte della tua bellezza.
+Bilancia | Bilancia, Capricorno ti ammira davvero.
+Scorpione | Scorpione, la tua passione illumina quello che tocchi.
+Sagittario | Sagittario, ogni tua scelta coraggiosa sta aprendo una strada.
+Capricorno | Capricorno, ricorda cosa conta davvero per te.
+Aquario | Aquario, meriti di essere felice, senza condizioni.
+Pesci | Pesci, disegna, scrivi, canta: scegli.
+Ariete | Ariete, domani ti aspetta una bella sorpresa.
+Toro | Toro, chi ti conosce sa quanto vali.
+Gemelli | Gemelli, il tuo sorriso resta nella memoria di chi ti incontra.
+Cancro | Cancro, chi ti conosce sa quanto è profondo il tuo affetto.
+Leone | Leone, Vergine ti ammira in silenzio.
+Vergine | Vergine, presto avrai ciò che speri.
+Bilancia | Bilancia, sta arrivando un momento di gioia.
+Scorpione | Scorpione, oggi non pensare a quel messaggio.
+Sagittario | Sagittario, la fortuna ama chi ha il tuo spirito.
+Capricorno | Capricorno, non devi fare tutto senza aiuto.
+Aquario | Aquario, una dolce notizia è in arrivo.
+Pesci | Pesci, prenditi il tempo di ascoltare come ti senti.
