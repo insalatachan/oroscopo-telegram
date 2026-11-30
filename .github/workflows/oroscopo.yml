@@ -2,7 +2,7 @@ name: Oroscopo Telegram
 
 on:
   schedule:
-    - cron: "0 9 * * *"
+    - cron: "0 8,16,22 * * *"
       timezone: "Europe/Rome"
   workflow_dispatch:
 
