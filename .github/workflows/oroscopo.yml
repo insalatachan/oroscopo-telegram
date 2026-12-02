@@ -2,8 +2,8 @@ name: Oroscopo Telegram
 
 on:
   schedule:
-    # Segno fortunato e sfortunato del giorno (circa alle 7)
-    - cron: "57 6 * * *"
+    # Segno fortunato e sfortunato del giorno (alle 6:47)
+    - cron: "47 6 * * *"
       timezone: "Europe/Rome"
     # Oroscopo: 12 messaggi, tre volte al giorno
     - cron: "47 7,15,21 * * *"
@@ -45,5 +45,5 @@ jobs:
       - name: Pubblica i messaggi su Telegram
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          MODO: ${{ github.event.schedule == '57 6 * * *' && 'fortuna' || inputs.modo || 'oroscopo' }}
+          MODO: ${{ github.event.schedule == '47 6 * * *' && 'fortuna' || inputs.modo || 'oroscopo' }}
         run: python bot.py
