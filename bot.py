@@ -129,7 +129,22 @@ def invia_messaggio(messaggio, segno):
     print(f"Messaggio pubblicato per {segno}", flush=True)
 
 
-def main():
+def segni_del_giorno():
+    fortunato, sfortunato = random.sample(list(SEGNI), 2)
+
+    emoji_f, scritta_f = SEGNI[fortunato]
+    emoji_s, scritta_s = SEGNI[sfortunato]
+
+    messaggio = (
+        f"Segno fortunato del giorno: {emoji_f} {scritta_f}\n"
+        f"Segno sfortunato del giorno: {emoji_s} {scritta_s}"
+    )
+
+    invia_messaggio(messaggio, "segni del giorno")
+    print("Completato: pubblicati i segni del giorno.", flush=True)
+
+
+def oroscopo():
     frasi = carica_frasi()
 
     # Dodici modelli diversi, assegnati casualmente ai dodici segni.
@@ -154,6 +169,18 @@ def main():
         time.sleep(1)
 
     print("Completato: pubblicati tutti i 12 messaggi.", flush=True)
+
+
+def main():
+    # MODO viene impostato dal workflow: "fortuna" alle 7, "oroscopo" negli altri orari.
+    modo = os.environ.get("MODO", "oroscopo").strip().lower()
+
+    if modo == "fortuna":
+        segni_del_giorno()
+    elif modo == "oroscopo":
+        oroscopo()
+    else:
+        raise ValueError(f"MODO sconosciuto: {modo}")
 
 
 if __name__ == "__main__":
